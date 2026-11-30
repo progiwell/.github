@@ -1,6 +1,6 @@
 # Progiwell
 
-> Pronounced **pro-jee-well** (`/ˈproʊ.dʒi.wɛl/`, soft "g" as in Italian *Luigi*) — an independent lab building lightweight, privacy-first open-source utilities and self-hosted tools.
+> Pronounced **pro-jee-well** (`/ˈproʊ.dʒi.wɛl/`, soft "g" as in Italian *Luigi*) — a solo open-source project building lightweight, privacy-first utilities and self-hosted tools.
 
 ---
 
@@ -25,5 +25,6 @@
 
 - **Website:** [progiwell.com](https://progiwell.com)
 - **Shared Privacy Policy:** [progiwell.com/privacy/](https://progiwell.com/privacy/)
+- **Donate:** [progiwell.com/donate](https://progiwell.com/donate/) · [Ko-fi](https://ko-fi.com/progiwell)
 - **Security Policy:** [SECURITY.md](SECURITY.md)
 - **Contact:** [support@progiwell.com](mailto:support@progiwell.com)
