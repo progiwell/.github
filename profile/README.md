@@ -1,6 +1,8 @@
+![Progiwell — Lightweight, well-crafted open-source software](https://progiwell.com/assets/og-image.png)
+
 # Progiwell
 
-> Pronounced **pro-jee-well** (`/ˈproʊ.dʒi.wɛl/`, soft "g" as in Italian *Luigi*) — a solo open-source project building lightweight, privacy-first utilities and self-hosted tools.
+> Pronounced **pro-jee-well** (`/ˈproʊ.dʒi.wɛl/`, soft "g" as in Italian *Luigi*) — an open-source collection of lightweight, privacy-first utilities and self-hosted tools.
 
 ---
 
@@ -25,6 +27,6 @@
 
 - **Website:** [progiwell.com](https://progiwell.com)
 - **Shared Privacy Policy:** [progiwell.com/privacy/](https://progiwell.com/privacy/)
-- **Donate:** [progiwell.com/donate](https://progiwell.com/donate/) · [Ko-fi](https://ko-fi.com/progiwell)
+- **Donate:** [progiwell.com/donate](https://progiwell.com/donate/) · [GitHub Sponsors](https://github.com/sponsors/progiwell) · [Ko-fi](https://ko-fi.com/progiwell)
 - **Security Policy:** [SECURITY.md](SECURITY.md)
 - **Contact:** [support@progiwell.com](mailto:support@progiwell.com)
